@@ -14,7 +14,7 @@
 ## 👨‍💻 About Me
 
 Currently a Java Full Stack Intern at JSpiders - Training & Development Center, contributing to projects with a focus on Java Database Connectivity (JDBC), Core Java, and the Spring Framework.  
-Pursuing a Bachelor of Engineering in Computer Science at Government Engineering College Nargund, with a strong interest in Java development and full-stack web applications. Committed to continuous learning and skill development in software development and related technologies.
+Pursuing a Bachelor of Engineering in Computer Science And Engineering at Government Engineering College Nargund, with a strong interest in Java development and full-stack web applications. Committed to continuous learning and skill development in software development and related technologies.
 
 
 ---
